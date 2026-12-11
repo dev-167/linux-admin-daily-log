@@ -1,1 +1,2 @@
 tag | 08.12.26: systemctl , ss -tulpen und chmod ausgeführt\
+tag | 11.12.26: systemctl , ss -tulpen und chmod ausgeführt, testskript2.sh unter /home/shared für die Gruppe sharefiles
